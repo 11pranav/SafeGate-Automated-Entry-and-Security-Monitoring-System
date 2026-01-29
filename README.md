@@ -1,1 +1,3 @@
-# SafeGate-Automated-Entry-and-Security-Monitoring-System
+This project is built to provide a simple, user-friendly digital system for managing visitor entry and improving security in residential communities. It replaces traditional paper-based registers with an efficient digital platform, ensuring faster, more accurate, and easily accessible records. By digitizing the entire process, the system effectively solves common problems found in manual methods, such as missing entries, slow verification, and the absence of proper tracking for visitors and security activities.
+
+The project includes features like: Adding visitor details at the security gate Keeping a simple record of who entered and exited Allowing residents to view or approve visitors Storing information in a proper database Providing login access for different users (resident, security, admin)
